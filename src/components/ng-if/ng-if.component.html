@@ -1,0 +1,45 @@
+<p>ng-if works!</p>
+<div class="container">
+  <div *ngIf="num1===num2">
+   <p>This is a Para</p>
+</div>
+
+
+<div *ngIf="isDivVisible">
+   <p class="lead">This is a para2</p>
+</div>
+<div>
+     <button (click)="hideDiv()" class="btn btn-outline-dark">Hide</button>
+     <button (click)="showDiv()" class="btn btn-outline-primary">Show</button>
+</div>
+<p>City List</p>
+<ul>
+   <li *ngFor="let city of cityArray">
+      {{city}}
+   </li>
+</ul>
+<div class="row">
+    <div class="col-md-6">
+       <table class="table table-striped">
+                 <thead>
+                     <tr>
+                          <th>Sr. No.</th>
+                          <th>Name</th>
+                          <th>Age</th>
+                          <th>Course</th>
+                     </tr>
+                 </thead>
+                 <tbody>
+                    <tr *ngFor="let student of studentList;let srNo=index">
+                       <td>{{srNo+1}}</td>
+                       <td>{{student.name}}</td>
+                       <td>{{student.age}}</td>
+                       <td>{{student.course}}</td>
+
+                    </tr>
+                 </tbody>
+       </table>
+    </div>
+</div>
+
+</div>

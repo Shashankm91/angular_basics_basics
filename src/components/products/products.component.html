@@ -1,0 +1,35 @@
+<div class="container">
+  <div class="row py-4">
+    <div class="col-12">
+      <button class="btn btn-primary" (click)="add()">Add</button>
+    </div>
+  </div>
+  <div class="row py-4">
+    <div class="col-12">
+      <table class="table table-striped">
+        <thead>
+          <th>#</th>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Description</th>
+          <th>Action</th>
+        </thead>
+        <tbody>
+          @for(product of products;track $index){
+          <tr>
+            <td>{{product.id}}</td>
+            <td>{{product.name}}</td>
+            <td>{{product.price}}</td>
+            <td>{{product.description}}</td>
+            <td>
+              <button class="btn btn-outline-dark">Edit</button>
+              <button class="btn btn-outline-danger">Delete</button>
+
+            </td>
+          </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

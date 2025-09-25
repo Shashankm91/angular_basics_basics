@@ -1,0 +1,22 @@
+<div class="container">
+    <table class="table table-striped">
+         <thead>
+              <th>#</th>
+              <th>Name</th>
+              <th>Course</th>
+              <th>Marks</th>
+         </thead>
+         <tbody>
+             @for(student of students;track $index){
+              <tr>
+                  <td>{{student.id}}</td>
+                  <td>{{student.name}}</td>
+                  <td>{{student.course}}</td>
+                  <td>{{student.marks}}</td>
+
+              </tr>
+             }
+         </tbody>
+    </table>
+</div>
+

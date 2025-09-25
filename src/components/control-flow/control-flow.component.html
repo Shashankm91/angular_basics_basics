@@ -1,0 +1,29 @@
+<p>control-flow works!</p>
+@if(isDivVisible){
+  <p>This is Para</p>
+}@else{
+  <p>No Para</p>
+}
+<br><br>
+@if(day==='Mon'){
+  <p>Monday</p>
+}@else if(day==='Tue'){
+  <p>Tuesday</p>
+}@else{
+  <p>Wednesday</p>
+}
+<!-- @for -->
+ <ul>
+     @for(city of cityArray;track $index){
+         <li>{{city}}</li>
+     }
+ </ul>
+
+ <br><br>
+ <select [(ngModel)]="selectedCity">
+     <option value="">Select Any City</option>
+     @for(city of cityArray;track $index){
+      <option value="{{city}}">{{city}}</option>
+     }
+ </select>
+ <p><strong>You Select:</strong> {{selectedCity}}</p>

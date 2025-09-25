@@ -1,0 +1,22 @@
+<p>attribute-directive works!</p>
+
+<select [(ngModel)]="divBgColor">
+   <option value="">Select Color</option>
+   @for(color of colors;track $index){
+    <option value="{{color.className}}">{{color.colorName}}</option>
+   }
+
+</select>
+<div class="p-2" [ngClass]="divBgColor">
+  @if(divBgColor==='bg-dark'){
+    <!-- <h2 [class]="textColor">My Div</h2> -->
+    <h2 class="text-white">My Div</h2>
+
+  }@else{
+    <h2>My Div</h2>
+  }
+</div>
+<br><br>
+<div [ngStyle]="{'background-color':'red','color':'#fff'}">
+   Applying NgStyle on this div
+</div>

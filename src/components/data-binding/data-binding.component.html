@@ -1,0 +1,36 @@
+<h2>User Profile</h2>
+<p>Data binding with interpolation</p>
+<p><strong>FirstName:</strong>{{firstName}}</p>
+<p><strong>LastName:</strong>{{lastName}}</p>
+<p><strong>RollNo:</strong>{{rollNo}}</p>
+<p><strong>Bind Data with Property Binding</strong></p>
+<input type="text" [value]="firstName">
+<br><br>
+<input type="text" [placeholder]="myPlaceholder">
+<br><br>
+<div [class]="bgColor">
+     Apply class bg-success
+</div>
+<br><br>
+<p><strong>Bind Data with Event Binding</strong></p>
+<button type="button" (click)="showMesg()">Click Me</button>
+<button type="button" (click)="changeCourseName('React')">React</button>
+<button type="button" (click)="changeCourseName('Angular')">Angular</button>
+<button type="button" (click)="changeCourseName('Vue JS')">Vue JS</button>
+<button type="button" (click)="changeCourseName('Java')">Java</button>
+
+<p><strong>Your Choice:</strong> {{courseName}}</p>
+<br><br>
+<p>Two Way Data Binding</p>
+<input type="text" [(ngModel)]="courseName">-{{courseName}}
+<br><br>
+<select [(ngModel)]="state">
+   <option value="">Select State</option>
+   <option value="MH">Maharashtra</option>
+   <option value="OD">Odisa</option>
+   <option value="AS">Aasam</option>
+</select>
+<br><br>
+State: {{state}}
+
+

@@ -1,0 +1,21 @@
+<div class="container">
+    <h2>{{id ? 'Edit':'Add'}} Product</h2>
+    <form (ngSubmit)="save()">
+       <div class="mb-3">
+           <label for="name">Name</label>
+           <input type="text" name="name" class="form-control" placeholder="Enter Product Name" [(ngModel)]="product.name">
+       </div>
+       <div class="mb-3">
+           <label for="name">Price</label>
+           <input type="text" class="form-control" placeholder="Enter Product Price" name="price" [(ngModel)]="product.price">
+       </div>
+       <div class="mb-3">
+           <label for="description">Description</label>
+           <textarea name="" id="" cols="30" rows="10" name="description" placeholder="Enter Message" class="form-control" [(ngModel)]="product.description"></textarea>
+       </div>
+       <div class="mb-3">
+        <button class="btn btn-success">Add Product</button>
+       </div>
+
+    </form>
+</div>

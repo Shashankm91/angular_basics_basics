@@ -1,0 +1,36 @@
+<div class="container">
+   <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Firstname</label>
+    <input type="text" class="form-control" [(ngModel)]="userObj.firstName" name="firstName" #firstName="ngModel" minlength="4" required>
+
+    @if((firstName.errors?.['required']) && (firstName.touched ||firstName.dirty)){
+     <p class="text-danger">
+     This Field is required.
+    </p>
+
+    }
+
+    @if(firstName.hasError('minlength')){
+      <p class="text-danger">
+         FirstName must be at least 4 chars
+      </p>
+    }
+
+  </div>
+  <div class="mb-3">
+    <label  class="form-label">Lastname</label>
+    <input type="text" class="form-control" [(ngModel)]="userObj.lastName" name="lastName" #lastName="ngModel">
+  </div>
+   <div class="mb-3">
+    <label  class="form-label">Username</label>
+    <input type="text" class="form-control"[(ngModel)]="userObj.userName" name="userName" #userName="ngModel">
+  </div>
+   <div class="mb-3">
+    <label  class="form-label">City</label>
+    <input type="text" class="form-control" [(ngModel)]="userObj.city" name="city" #city="ngModel">
+  </div>
+  <button type="submit" class="btn btn-primary" (click)="submitForm()">Submit</button>
+</form>
+</div>
+
